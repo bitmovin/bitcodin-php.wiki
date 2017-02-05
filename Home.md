@@ -191,7 +191,7 @@ They look straightforward. But not having used guzzle before I don't have the co
 It is enough that I shared what it took to get me going this weekend. Hope it helps someone else.
 
 
-
+```
 diff --git a/lib/ApiResource.php b/lib/ApiResource.php
 index 218c10b..c18db70 100644
 --- a/lib/ApiResource.php
