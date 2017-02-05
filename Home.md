@@ -245,4 +245,4 @@ index 218c10b..c18db70 100644
 
 So I do all this shit, then I discover https://github.com/bitmovin/bitmovin-php
 
-wtf? I do not know.
+wtf? bit CODIN vs bit MOVIN ? I do not know.
