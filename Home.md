@@ -243,10 +243,3 @@ index 218c10b..c18db70 100644
      protected static function _deleteRequest($url, $expectedStatusCode)```
 ```
 
-
-
-=========================================================
-
-The bitmovin API for PHP is a seamless integration with the [bitmovin cloud transcoding system](http://www.bitmovin.com). It enables the generation of MPEG-DASH and HLS content in just a few minutes.
-
-see https://github.com/bitmovin/bitcodin-php
